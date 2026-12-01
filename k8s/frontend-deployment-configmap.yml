@@ -9,6 +9,7 @@ spec:
       app: frontend-td-app  
   template:
     metadata:
+      name: frontend-td-app
       labels:
         app: frontend-td-app
     spec:
