@@ -45,7 +45,7 @@ jobs:
           kubectl apply -f k8s/frontend-service.yml
           kubectl rollout status deployment/frontend-td-app --timeout=180s
 
-      - name: Publish inde2x.html
+      - name: Publish index.html
         run: |
           kubectl exec -i deployment/frontend-td-app -- sh -c \
             'cat > /usr/share/nginx/html/index.html.tmp &&
