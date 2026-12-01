@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: 
+  name: frontend-td-app
 spec:
   replicas: 4
   selector:
@@ -9,7 +9,6 @@ spec:
       app: frontend-td-app  
   template:
     metadata:
-      name: frontend-td-app
       labels:
         app: frontend-td-app
     spec:
